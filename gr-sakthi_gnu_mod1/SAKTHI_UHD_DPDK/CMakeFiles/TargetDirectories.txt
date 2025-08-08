@@ -1,0 +1,8 @@
+/home/reio/sakthi_sample/SAKTHI_UHD_DPDK/gr-sakthi_gnu_mod1/SAKTHI_UHD_DPDK/CMakeFiles/sakthi_uhd_dpdk.dir
+/home/reio/sakthi_sample/SAKTHI_UHD_DPDK/gr-sakthi_gnu_mod1/SAKTHI_UHD_DPDK/CMakeFiles/sakthi_uhd_dpdk_qa_my_block.cc.dir
+/home/reio/sakthi_sample/SAKTHI_UHD_DPDK/gr-sakthi_gnu_mod1/SAKTHI_UHD_DPDK/CMakeFiles/edit_cache.dir
+/home/reio/sakthi_sample/SAKTHI_UHD_DPDK/gr-sakthi_gnu_mod1/SAKTHI_UHD_DPDK/CMakeFiles/rebuild_cache.dir
+/home/reio/sakthi_sample/SAKTHI_UHD_DPDK/gr-sakthi_gnu_mod1/SAKTHI_UHD_DPDK/CMakeFiles/list_install_components.dir
+/home/reio/sakthi_sample/SAKTHI_UHD_DPDK/gr-sakthi_gnu_mod1/SAKTHI_UHD_DPDK/CMakeFiles/install.dir
+/home/reio/sakthi_sample/SAKTHI_UHD_DPDK/gr-sakthi_gnu_mod1/SAKTHI_UHD_DPDK/CMakeFiles/install/local.dir
+/home/reio/sakthi_sample/SAKTHI_UHD_DPDK/gr-sakthi_gnu_mod1/SAKTHI_UHD_DPDK/CMakeFiles/install/strip.dir

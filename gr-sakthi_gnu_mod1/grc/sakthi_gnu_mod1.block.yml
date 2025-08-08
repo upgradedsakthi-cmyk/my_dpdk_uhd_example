@@ -1,0 +1,26 @@
+id: sakthi_uhd_dpdk_my_block
+file_format: 1
+name: SAKTHI_UHD_DPDK
+category: '[Custom]'
+flags: []
+
+templates:
+  imports: from sakthi_uhd_dpdk.my_block import MyBlock
+  make: MyBlock()
+
+inputs:
+  - label: in
+    domain: stream
+    dtype: float
+    vlen: 1
+
+outputs:
+  - label: out
+    domain: stream
+    dtype: float
+    vlen: 1
+
+documentation: |
+    This block is a custom SAKTHI UHD DPDK implementation
+
+file_format: 1

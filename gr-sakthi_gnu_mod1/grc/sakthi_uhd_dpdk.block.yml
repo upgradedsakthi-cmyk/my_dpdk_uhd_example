@@ -1,0 +1,22 @@
+file_format: 1
+id: sakthi_uhd_dpdk_my_block
+label: SAKTHI_UHD_DPDK
+category: '[Custom]'
+description: DPDK-based UHD transport block.
+imports:
+  - from sakthi_uhd_dpdk.my_block import MyBlock
+make: MyBlock()
+parameters:
+  - id: name
+    label: Name
+    dtype: string
+    default: SAKTHI_UHD_DPDK
+    hide: part
+inputs:
+  - label: in
+    dtype: float
+    vlen: 1
+outputs:
+  - label: out
+    dtype: float
+    vlen: 1

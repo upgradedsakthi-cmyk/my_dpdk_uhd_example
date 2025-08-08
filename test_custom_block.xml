@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<block>
+  <name>Test Custom Block</name>
+  <key>test_custom_block</key>
+  <category>[Custom]</category>
+  <import>from gnuradio import gr</import>
+  <make>gr.null_sink(gr.sizeof_float)</make>
+  <sink>
+    <name>in</name>
+    <type>float</type>
+    <vlen>1</vlen>
+  </sink>
+  <doc>Minimal test block for Custom category.</doc>
+</block>

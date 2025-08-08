@@ -1,0 +1,6 @@
+/usr/local/lib/libsakthi_uhd_dpdk.so
+/usr/local/share/gnuradio/grc/blocks/sakthi_gnu_mod1.block.yml
+/usr/local/lib/python3/dist-packages/sakthi_uhd_dpdk/my_block.py
+/usr/local/lib/python3/dist-packages/sakthi_uhd_dpdk/__init__.py
+/cmake/sakthi_uhd_dpdk/sakthi_uhd_dpdkTargets.cmake
+/cmake/sakthi_uhd_dpdk/sakthi_uhd_dpdkTargets-noconfig.cmake

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<block>
+    <name>SAKTHI_UHD_DPDK</name>
+    <key>sakthi_uhd_dpdk_my_block</key>
+    <category>Custom</category>
+    <import>from sakthi_uhd_dpdk.my_block import MyBlock</import>
+    <make>MyBlock()</make>
+    <param>
+        <name>name</name>
+        <key>name</key>
+        <type>string</type>
+        <default>SAKTHI_UHD_DPDK</default>
+        <hide>part</hide>
+    </param>
+    <sink>
+        <name>in</name>
+        <type>float</type>
+        <vlen>1</vlen>
+    </sink>
+    <source>
+        <name>out</name>
+        <type>float</type>
+        <vlen>1</vlen>
+    </source>
+    <doc>
+        DPDK-based UHD transport block.
+    </doc>
+</block>
